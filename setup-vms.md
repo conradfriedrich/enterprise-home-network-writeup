@@ -1,4 +1,3 @@
-
 The project consists of the following VMs:
 1. Domain Controller `project-x-dc`, image: `Windows Server 2025.iso`
 2. Windows Workstation `project-x-win-client`, image: `Windows 11 Enterprise.iso`
@@ -521,4 +520,3 @@ sudo virsh shutdown project-x-sec-box
 sudo virsh snapshot-create-as project-x-sec-box clean-install --disk-only --atomic \
   --diskspec vda,snapshot=external,file=/var/lib/libvirt/images/project-x-sec-box.clean-install
 ```
-
