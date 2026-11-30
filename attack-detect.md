@@ -45,7 +45,7 @@ In wazuh, the attack triggers several alerts, enabling manual detection.
 
 For example, `rule.id 2502` 
 ```
-Nov 30 00:26:58 corp-svr sshd[11767]: PAM 3 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=10.0.0.130  user=root
+corp-svr sshd[11767]: PAM 3 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=10.0.0.130  user=root
 ```
 And `rule.id 5670`
 ```
