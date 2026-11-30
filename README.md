@@ -5,6 +5,6 @@ The VMs are configured to be vulnerable, such that an attacker can break into th
 The project is adapted from projectsecurity.io, with several customizations.
 
 - [Setup VMs](setup-vms.md) 
-- [Configure Vulnerable Environment]()       
-- [Attack scenario]()       
+- [Configure Vulnerable Environment](configure-vuln.md)       
+- [Attack scenario](attack-detect.md)       
 - [Detecting the attack]()       
